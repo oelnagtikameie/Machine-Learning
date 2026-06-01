@@ -1,0 +1,21 @@
+true_label,predicted_label,count,rate_in_true_class
+Sandal,Bag,856,0.856
+Sneaker,Bag,851,0.851
+T-shirt/top,Bag,826,0.826
+Ankle boot,Bag,822,0.822
+Shirt,Bag,788,0.788
+Pullover,Bag,782,0.782
+Coat,Bag,777,0.777
+Dress,Bag,761,0.761
+Trouser,Bag,736,0.736
+Coat,Shirt,182,0.182
+Dress,Shirt,122,0.122
+Pullover,Shirt,120,0.12
+T-shirt/top,Shirt,119,0.119
+Sneaker,Shirt,101,0.101
+Ankle boot,Shirt,101,0.101
+Sandal,Shirt,98,0.098
+Trouser,Shirt,80,0.08
+Bag,Shirt,57,0.057
+T-shirt/top,Pullover,36,0.036
+Coat,Pullover,30,0.03

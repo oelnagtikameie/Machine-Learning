@@ -1,0 +1,6 @@
+model,epoch,loss,train_accuracy,test_accuracy
+cnn_foreground_lr_default,1,0.43366884586016335,0.8944,0.8837
+cnn_foreground_lr_default,2,0.3067418654600779,0.9104666666666666,0.897
+cnn_foreground_lr_default,3,0.27195299366315207,0.89825,0.8829
+cnn_foreground_lr_default,4,0.24988406934738158,0.92675,0.9025
+cnn_foreground_lr_default,5,0.23320061659018199,0.9329833333333334,0.9095

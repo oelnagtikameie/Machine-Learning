@@ -1,0 +1,23 @@
+{
+  "data_dir": "D:\\桌面\\Machine Learning\\fashion-mnist-master\\data\\fashion",
+  "output_dir": "D:\\桌面\\Machine Learning\\fashion-mnist-master\\course_experiment\\outputs_full\\20260601_165732",
+  "seed": 42,
+  "train_limit": null,
+  "test_limit": null,
+  "epochs": 5,
+  "batch_size": 128,
+  "lr": 0.001,
+  "svm_iter": 1000,
+  "svm_alphas": [
+    0.001,
+    0.0001,
+    1e-05
+  ],
+  "cnn_lrs": [
+    0.001,
+    0.0005
+  ],
+  "run_tsne": true,
+  "tsne_samples": 2000,
+  "device": "cuda"
+}

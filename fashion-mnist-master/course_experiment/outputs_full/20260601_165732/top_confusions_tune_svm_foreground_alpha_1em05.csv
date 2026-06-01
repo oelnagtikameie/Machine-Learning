@@ -1,0 +1,21 @@
+true_label,predicted_label,count,rate_in_true_class
+T-shirt/top,Shirt,169,0.169
+Coat,Pullover,156,0.156
+Shirt,T-shirt/top,130,0.13
+Shirt,Pullover,127,0.127
+Shirt,Coat,115,0.115
+Pullover,Coat,111,0.111
+Pullover,Shirt,109,0.109
+Coat,Shirt,105,0.105
+Bag,Shirt,64,0.064
+T-shirt/top,Dress,63,0.063
+Dress,Shirt,56,0.056
+Shirt,Dress,54,0.054
+Sneaker,Sandal,53,0.053
+Ankle boot,Shirt,38,0.038
+Coat,Dress,36,0.036
+Dress,Coat,33,0.033
+Ankle boot,Sneaker,33,0.033
+Sandal,Sneaker,31,0.031
+Dress,Pullover,29,0.029
+Sandal,Shirt,28,0.028
