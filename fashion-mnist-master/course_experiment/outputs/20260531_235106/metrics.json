@@ -1,0 +1,34 @@
+[
+  {
+    "model": "svm_raw_rgb",
+    "type": "traditional_ml",
+    "feature_mode": "raw_rgb",
+    "train_accuracy": 0.99125,
+    "test_accuracy": 0.1,
+    "train_seconds": 0.16106867790222168
+  },
+  {
+    "model": "svm_foreground_distance",
+    "type": "traditional_ml",
+    "feature_mode": "foreground_distance",
+    "train_accuracy": 0.9875,
+    "test_accuracy": 0.79,
+    "train_seconds": 0.04382753372192383
+  },
+  {
+    "model": "cnn_bw_baseline",
+    "type": "neural_network",
+    "feature_mode": "bw",
+    "train_accuracy": 0.66125,
+    "test_accuracy": 0.175,
+    "train_seconds": 0.8304471969604492
+  },
+  {
+    "model": "cnn_color_aug",
+    "type": "neural_network",
+    "feature_mode": "random_aug",
+    "train_accuracy": 0.11125,
+    "test_accuracy": 0.1,
+    "train_seconds": 0.49987006187438965
+  }
+]

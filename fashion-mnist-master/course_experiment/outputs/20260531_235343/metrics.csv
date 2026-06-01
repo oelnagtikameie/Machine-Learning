@@ -1,0 +1,5 @@
+model,type,feature_mode,train_accuracy,test_accuracy,train_seconds
+svm_raw_rgb,traditional_ml,raw_rgb,0.99125,0.1,0.09317684173583984
+svm_foreground_distance,traditional_ml,foreground_distance,0.9875,0.79,0.05899858474731445
+cnn_bw_baseline,neural_network,bw,0.66125,0.175,0.41898012161254883
+cnn_foreground_distance,neural_network,foreground_distance,0.51375,0.51,0.3374783992767334
